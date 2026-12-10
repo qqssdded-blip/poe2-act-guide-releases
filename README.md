@@ -1,2 +1,5 @@
-# poe2-plant-guide-releases
-Installers and auto-update feed for Plant Oracle Guide (PoE2 overlay). Source is private.
+# PoE2 Act Guide Releases
+
+Latest Windows installer and automatic updates for PoE2 Act Guide.
+
+[Download PoE2 Act Guide](https://poe2-plant-guide-4ers.web.app/)
